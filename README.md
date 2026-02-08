@@ -1,0 +1,2 @@
+# Store Item Demand Forecasting Challenge
+Решение задачи на временные ряды. Соревнование на Kaggle [Store Item Demand Forecasting Challenge](https://www.kaggle.com/competitions/demand-forecasting-kernels-only/overview)
